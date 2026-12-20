@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>Cervello.Enrichment.Host.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Unlocks ASP.NET Core types (the health endpoint host) referenced by the
+         Sdk.Web host project so it can be referenced from a non-Web test SDK. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="8.0.11" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the Cervello v2 fixtures and the shared test support live in the engine test project; linked, not copied -->
+    <None Include="../Cervello.Enrichment.Tests/V2Fixtures/**" Link="V2Fixtures/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../Cervello.Enrichment.Tests/V2/V2TestSupport.cs" Link="V2/V2TestSupport.cs" />
+    <Compile Include="../Cervello.Enrichment.Tests/Rewire/FakeMemory.cs" Link="Rewire/FakeMemory.cs" />
+    <None Include="../Cervello.Enrichment.Tests/MemoryFixtures/**" Link="MemoryFixtures/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../Cervello.Enrichment.Tests/Memory/MemTestSupport.cs" Link="Memory/MemTestSupport.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Reference the host project so tests exercise the real drain seams (host config,
+         work-queue port + in-memory adapter, drain worker) against the engine's real
+         IngestStage + in-memory ledger. Builds nuget.org-only. -->
+    <ProjectReference Include="../../src/servers/Cervello.Enrichment.Host/Cervello.Enrichment.Host.csproj" />
+  </ItemGroup>
+
+</Project>

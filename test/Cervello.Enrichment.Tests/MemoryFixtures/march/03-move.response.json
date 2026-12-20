@@ -1,0 +1,24 @@
+{
+  "status": "committed",
+  "revision": 3,
+  "replayed": false,
+  "ids_final": true,
+  "results": [
+    {
+      "index": 0,
+      "op": "relate",
+      "action": "created",
+      "statement": "<id:s>",
+      "entities": [],
+      "mentions": []
+    },
+    {
+      "index": 1,
+      "op": "retract",
+      "action": "created",
+      "retraction": "<id:x>"
+    }
+  ],
+  "conflicts": [],
+  "warnings": []
+}

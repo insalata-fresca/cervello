@@ -1,0 +1,13 @@
+{
+  "idempotency_key": "march-04-undo",
+  "confirm": true,
+  "logged_at": "2026-03-15T09:00",
+  "logged_by": "claude",
+  "tool": "cervello_remember",
+  "operations": [
+    {
+      "op": "undo",
+      "change_set": 2
+    }
+  ]
+}

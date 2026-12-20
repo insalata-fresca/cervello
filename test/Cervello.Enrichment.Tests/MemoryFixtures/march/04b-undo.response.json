@@ -1,0 +1,26 @@
+{
+  "status": "committed",
+  "revision": 4,
+  "replayed": false,
+  "ids_final": true,
+  "results": [
+    {
+      "index": 0,
+      "op": "undo",
+      "action": "created",
+      "undo_of": 2,
+      "restored": [
+        {
+          "retraction": "<id:x>",
+          "range": {
+            "from": null,
+            "to": "2026-03-05"
+          }
+        }
+      ],
+      "voided_evidence": 2
+    }
+  ],
+  "conflicts": [],
+  "warnings": []
+}

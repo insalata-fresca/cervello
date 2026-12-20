@@ -1,0 +1,714 @@
+{
+  "revision": 3,
+  "as_of": "2026-12-02",
+  "entities": [
+    {
+      "entity": "e_0000000000000000000000000000a005",
+      "canonical": "e_0000000000000000000000000000a005",
+      "kind": "person",
+      "display_name": "Dario Lenz",
+      "self": false,
+      "identity": {
+        "merged_from": [],
+        "candidate_links": []
+      },
+      "resolved": {
+        "member_of": [
+          {
+            "statement": "s_00000000000000000000000000001021",
+            "value": {
+              "entity": "e_0000000000000000000000000000c003"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "job_title": [
+          {
+            "statement": "s_00000000000000000000000000001022",
+            "value": {
+              "text": "Operations Lead"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "site": [
+          {
+            "statement": "s_00000000000000000000000000001023",
+            "value": {
+              "text": "VIE"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "contract_kind": [
+          {
+            "statement": "s_00000000000000000000000000001024",
+            "value": {
+              "text": "permanent"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "is_external": [
+          {
+            "statement": "s_00000000000000000000000000001025",
+            "value": {
+              "literal": false
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "head_of": [
+          {
+            "statement": "s_00000000000000000000000000001026",
+            "value": {
+              "entity": "e_0000000000000000000000000000c003"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "reports_to": [
+          {
+            "statement": "s_00000000000000000000000000001038",
+            "value": {
+              "entity": "e_0000000000000000000000000000a001"
+            },
+            "scope": "chart:alpha",
+            "class": "possible"
+          }
+        ]
+      },
+      "statements": {
+        "name": [
+          {
+            "id": "s_00000000000000000000000000001020",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "text": "Dario Lenz"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "member_of": [
+          {
+            "id": "s_00000000000000000000000000001021",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000c003"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a2"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "job_title": [
+          {
+            "id": "s_00000000000000000000000000001022",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "text": "Operations Lead"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a2"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "site": [
+          {
+            "id": "s_00000000000000000000000000001023",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "text": "VIE"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a2"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "contract_kind": [
+          {
+            "id": "s_00000000000000000000000000001024",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "text": "permanent"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a2"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "is_external": [
+          {
+            "id": "s_00000000000000000000000000001025",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "literal": false
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a2"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "head_of": [
+          {
+            "id": "s_00000000000000000000000000001026",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000c003"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a2"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "reports_to": [
+          {
+            "id": "s_00000000000000000000000000001038",
+            "subject": "e_0000000000000000000000000000a005",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000a001"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha"
+            },
+            "basis": "inferred",
+            "certainty": "likely",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "possible",
+              "reason": "carried"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "agent_inference",
+                "observed_on": null
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ]
+      },
+      "conflicts": [],
+      "events": {
+        "recent": [
+          {
+            "event": "e_0000000000000000000000000000d006",
+            "occurred_at": "2026-12-01T10:00",
+            "kind": "meeting",
+            "title": "Ops review two"
+          },
+          {
+            "event": "e_0000000000000000000000000000d005",
+            "occurred_at": "2026-11-24T11:00",
+            "kind": "meeting",
+            "title": "Ops planning"
+          },
+          {
+            "event": "e_0000000000000000000000000000d002",
+            "occurred_at": "2026-10-06T14:00",
+            "kind": "meeting",
+            "title": "Ops sync"
+          },
+          {
+            "event": "e_0000000000000000000000000000d001",
+            "occurred_at": "2026-09-15T10:00",
+            "kind": "meeting",
+            "title": "Ops review"
+          }
+        ],
+        "total": 4
+      },
+      "truncated": false
+    }
+  ],
+  "related": [
+    {
+      "entity": "e_0000000000000000000000000000c003",
+      "kind": "org_unit",
+      "display_name": "Operations",
+      "via": {
+        "predicate": "member_of",
+        "statement": "s_00000000000000000000000000001021",
+        "direction": "out"
+      },
+      "depth": 1,
+      "resolved": {
+        "name": [
+          {
+            "statement": "s_00000000000000000000000000001004",
+            "value": {
+              "text": "Operations"
+            },
+            "scope": "chart:alpha",
+            "class": "possible"
+          }
+        ]
+      }
+    },
+    {
+      "entity": "e_0000000000000000000000000000a001",
+      "kind": "person",
+      "display_name": "Marta Quill",
+      "via": {
+        "predicate": "reports_to",
+        "statement": "s_00000000000000000000000000001038",
+        "direction": "out"
+      },
+      "depth": 1,
+      "resolved": {
+        "member_of": [
+          {
+            "statement": "s_00000000000000000000000000001007",
+            "value": {
+              "entity": "e_0000000000000000000000000000c001"
+            },
+            "scope": "chart:alpha/unit:alpha",
+            "class": "possible"
+          }
+        ],
+        "job_title": [
+          {
+            "statement": "s_00000000000000000000000000001008",
+            "value": {
+              "text": "Head of Alpha Desk"
+            },
+            "scope": "chart:alpha/unit:alpha",
+            "class": "possible"
+          }
+        ],
+        "site": [
+          {
+            "statement": "s_00000000000000000000000000001009",
+            "value": {
+              "text": "VIE"
+            },
+            "scope": "chart:alpha/unit:alpha",
+            "class": "possible"
+          }
+        ],
+        "contract_kind": [
+          {
+            "statement": "s_0000000000000000000000000000100a",
+            "value": {
+              "text": "permanent"
+            },
+            "scope": "chart:alpha/unit:alpha",
+            "class": "possible"
+          }
+        ],
+        "is_external": [
+          {
+            "statement": "s_0000000000000000000000000000100b",
+            "value": {
+              "literal": false
+            },
+            "scope": "chart:alpha/unit:alpha",
+            "class": "possible"
+          }
+        ],
+        "head_of": [
+          {
+            "statement": "s_0000000000000000000000000000100c",
+            "value": {
+              "entity": "e_0000000000000000000000000000c001"
+            },
+            "scope": "chart:alpha/unit:alpha",
+            "class": "possible"
+          }
+        ]
+      }
+    },
+    {
+      "entity": "e_0000000000000000000000000000a006",
+      "kind": "person",
+      "display_name": "Jo Marek",
+      "via": {
+        "predicate": "reports_to",
+        "statement": "s_00000000000000000000000000001035",
+        "direction": "in"
+      },
+      "depth": 1,
+      "resolved": {
+        "member_of": [
+          {
+            "statement": "s_00000000000000000000000000001028",
+            "value": {
+              "entity": "e_0000000000000000000000000000c003"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "job_title": [
+          {
+            "statement": "s_00000000000000000000000000001029",
+            "value": {
+              "text": "Operator"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "site": [
+          {
+            "statement": "s_0000000000000000000000000000102a",
+            "value": {
+              "text": "VIE"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "contract_kind": [
+          {
+            "statement": "s_0000000000000000000000000000102b",
+            "value": {
+              "text": "service_provider"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "is_external": [
+          {
+            "statement": "s_0000000000000000000000000000102c",
+            "value": {
+              "literal": true
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ]
+      }
+    },
+    {
+      "entity": "e_0000000000000000000000000000a007",
+      "kind": "person",
+      "display_name": "Tomas Lindqvist",
+      "via": {
+        "predicate": "reports_to",
+        "statement": "s_00000000000000000000000000001036",
+        "direction": "in"
+      },
+      "depth": 1,
+      "resolved": {
+        "member_of": [
+          {
+            "statement": "s_0000000000000000000000000000102e",
+            "value": {
+              "entity": "e_0000000000000000000000000000c003"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "job_title": [
+          {
+            "statement": "s_0000000000000000000000000000102f",
+            "value": {
+              "text": "Operator"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "site": [
+          {
+            "statement": "s_00000000000000000000000000001030",
+            "value": {
+              "text": "VIE"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "contract_kind": [
+          {
+            "statement": "s_00000000000000000000000000001031",
+            "value": {
+              "text": "permanent"
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ],
+        "is_external": [
+          {
+            "statement": "s_00000000000000000000000000001032",
+            "value": {
+              "literal": false
+            },
+            "scope": "chart:alpha/unit:u-a2",
+            "class": "possible"
+          }
+        ]
+      }
+    },
+    {
+      "entity": "e_0000000000000000000000000000d001",
+      "kind": "event",
+      "display_name": "Ops review",
+      "via": {
+        "predicate": "participated_in",
+        "statement": "s_00000000000000000000000000001074",
+        "direction": "out"
+      },
+      "depth": 1,
+      "resolved": {}
+    },
+    {
+      "entity": "e_0000000000000000000000000000d002",
+      "kind": "event",
+      "display_name": "Ops sync",
+      "via": {
+        "predicate": "participated_in",
+        "statement": "s_00000000000000000000000000001077",
+        "direction": "out"
+      },
+      "depth": 1,
+      "resolved": {}
+    },
+    {
+      "entity": "e_0000000000000000000000000000d005",
+      "kind": "event",
+      "display_name": "Ops planning",
+      "via": {
+        "predicate": "participated_in",
+        "statement": "s_00000000000000000000000000001080",
+        "direction": "out"
+      },
+      "depth": 1,
+      "resolved": {}
+    },
+    {
+      "entity": "e_0000000000000000000000000000d006",
+      "kind": "event",
+      "display_name": "Ops review two",
+      "via": {
+        "predicate": "participated_in",
+        "statement": "s_00000000000000000000000000001083",
+        "direction": "out"
+      },
+      "depth": 1,
+      "resolved": {}
+    }
+  ]
+}

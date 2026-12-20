@@ -1,0 +1,608 @@
+{
+  "clock": "2026-12-02T09:12",
+  "store": "people/ and timeline/ of this folder",
+  "cases": [
+    {
+      "stem": "Dec 1 at 09:31 Frédérique Silvano",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Frédérique",
+          "Silvano"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Frédérique",
+            "slug": "frederique-martin",
+            "confidence": 0.85
+          },
+          {
+            "token": "Silvano",
+            "slug": "silvano-moretti",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-01_0931_frederique-silvano"
+      }
+    },
+    {
+      "stem": "Jul 31 at 08:42 Silvano Stig after Silvano Gaspard",
+      "mtime": "2026-08-12T09:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-07-31T08:42",
+        "year_source": "mtime",
+        "tokens": [
+          "Silvano",
+          "Stig",
+          "Gaspard"
+        ],
+        "ignored_tokens": [
+          "after"
+        ],
+        "participants": [
+          {
+            "token": "Silvano",
+            "slug": "silvano-moretti",
+            "confidence": 0.9
+          },
+          {
+            "token": "Stig",
+            "slug": "stig-keller",
+            "confidence": 0.9
+          },
+          {
+            "token": "Gaspard",
+            "slug": "gaspard-roux",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-07-31_0842_silvano-stig-gaspard"
+      }
+    },
+    {
+      "stem": "Dec 14 at 10:40 Silvano Frédéric Xander Cybersecurity",
+      "mtime": "2026-07-04T09:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2025-12-14T10:40",
+        "year_source": "mtime",
+        "tokens": [
+          "Silvano",
+          "Frédéric",
+          "Xander",
+          "Cybersecurity"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Silvano",
+            "slug": "silvano-moretti",
+            "confidence": 0.85
+          },
+          {
+            "token": "Frédéric",
+            "slug": "frederic-aubert",
+            "confidence": 0.85
+          },
+          {
+            "token": "Xander",
+            "slug": "xander-pons",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [
+          {
+            "token": "Cybersecurity",
+            "resolution": "none",
+            "candidates": []
+          }
+        ],
+        "transcript_id": "2025-12-14_1040_silvano-frederic-xander-cybersecurity"
+      }
+    },
+    {
+      "stem": "May 19 at 10:01",
+      "mtime": "2026-05-20T07:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-05-19T10:01",
+        "year_source": "mtime",
+        "tokens": [],
+        "ignored_tokens": [],
+        "participants": [],
+        "unresolved": [],
+        "transcript_id": "2026-05-19_1001_unknown"
+      }
+    },
+    {
+      "stem": "Gaspard 121 Jun 1 at 08:39",
+      "mtime": "2026-06-02T10:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-06-01T08:39",
+        "year_source": "mtime",
+        "tokens": [
+          "Gaspard"
+        ],
+        "ignored_tokens": [
+          "121"
+        ],
+        "participants": [
+          {
+            "token": "Gaspard",
+            "slug": "gaspard-roux",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-06-01_0839_gaspard"
+      }
+    },
+    {
+      "stem": "Copy of Jun 17 at 15:09",
+      "mtime": "2026-07-04T09:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-06-17T15:09",
+        "year_source": "mtime",
+        "tokens": [],
+        "ignored_tokens": [
+          "Copy",
+          "of"
+        ],
+        "participants": [],
+        "unresolved": [],
+        "transcript_id": "2026-06-17_1509_unknown"
+      }
+    },
+    {
+      "stem": "Recording 23",
+      "mtime": "2026-11-03T13:20:10Z",
+      "expected": {
+        "matched": false,
+        "recorded_at": "2026-11-03T14:20",
+        "year_source": "fallback",
+        "tokens": [],
+        "ignored_tokens": [
+          "Recording",
+          "23"
+        ],
+        "participants": [],
+        "unresolved": [],
+        "transcript_id": "2026-11-03_1420_unknown"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31 Fred Stig",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Fred",
+          "Stig"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Fred",
+            "slug": "frederic-aubert",
+            "confidence": 1.0
+          },
+          {
+            "token": "Stig",
+            "slug": "stig-keller",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-01_0931_fred-stig"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31 Fre Stig",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Fre",
+          "Stig"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Stig",
+            "slug": "stig-keller",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [
+          {
+            "token": "Fre",
+            "resolution": "ambiguous",
+            "candidates": [
+              "frederique-martin",
+              "frederic-aubert"
+            ]
+          }
+        ],
+        "transcript_id": "2026-12-01_0931_fre-stig"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31 Marta Rinaldi Paolo",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta",
+          "Rinaldi",
+          "Paolo"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta Rinaldi",
+            "slug": "marta-rinaldi",
+            "confidence": 1.0
+          },
+          {
+            "token": "Paolo",
+            "slug": "paolo-bianchi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-01_0931_marta-rinaldi-paolo"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31 Marta Paolo",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta",
+          "Paolo"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          },
+          {
+            "token": "Paolo",
+            "slug": "paolo-bianchi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-01_0931_marta-paolo"
+      }
+    },
+    {
+      "stem": "Feb 29 at 10:00 Marta",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2024-02-29T10:00",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2024-02-29_1000_marta"
+      }
+    },
+    {
+      "stem": "Feb 30 at 10:00 Marta",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": false,
+        "recorded_at": "2026-12-02T09:00",
+        "year_source": "fallback",
+        "tokens": [
+          "Feb",
+          "at",
+          "Marta"
+        ],
+        "ignored_tokens": [
+          "30",
+          "10:00"
+        ],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [
+          {
+            "token": "Feb",
+            "resolution": "none",
+            "candidates": []
+          },
+          {
+            "token": "at",
+            "resolution": "none",
+            "candidates": []
+          }
+        ],
+        "transcript_id": "2026-12-02_0900_feb-at-marta"
+      }
+    },
+    {
+      "stem": "Mar 5 at 24:10 Marta",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": false,
+        "recorded_at": "2026-12-02T09:00",
+        "year_source": "fallback",
+        "tokens": [
+          "Mar",
+          "at",
+          "Marta"
+        ],
+        "ignored_tokens": [
+          "5",
+          "24:10"
+        ],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [
+          {
+            "token": "Mar",
+            "resolution": "ambiguous",
+            "candidates": [
+              "marta-rinaldi",
+              "frederique-martin"
+            ]
+          },
+          {
+            "token": "at",
+            "resolution": "none",
+            "candidates": []
+          }
+        ],
+        "transcript_id": "2026-12-02_0900_mar-at-marta"
+      }
+    },
+    {
+      "stem": "Sept 3 at 9.05 Paolo",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-09-03T09:05",
+        "year_source": "mtime",
+        "tokens": [
+          "Paolo"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Paolo",
+            "slug": "paolo-bianchi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-09-03_0905_paolo"
+      }
+    },
+    {
+      "stem": "Dec 2 at 10:00 Marta",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2025-12-02T10:00",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2025-12-02_1000_marta"
+      }
+    },
+    {
+      "stem": "Dec 2 at 09:00 Marta",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-02T09:00",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-02_0900_marta"
+      }
+    },
+    {
+      "stem": "Jan 5 at 11:00 Marta",
+      "mtime": "2027-01-04T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-01-05T11:00",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-01-05_1100_marta"
+      }
+    },
+    {
+      "stem": "Oct 27 at 02:30 Paolo",
+      "mtime": "2026-10-28T10:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-10-27T02:30",
+        "year_source": "mtime",
+        "tokens": [
+          "Paolo"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Paolo",
+            "slug": "paolo-bianchi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-10-27_0230_paolo"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31 D'Angelo Jean-Luc Marta",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "D'Angelo",
+          "Jean-Luc",
+          "Marta"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [
+          {
+            "token": "D'Angelo",
+            "resolution": "none",
+            "candidates": []
+          },
+          {
+            "token": "Jean-Luc",
+            "resolution": "none",
+            "candidates": []
+          }
+        ],
+        "transcript_id": "2026-12-01_0931_d-angelo-jean-luc-marta"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31, Marta+Paolo/Gaspard",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Marta",
+          "Paolo",
+          "Gaspard"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Marta",
+            "slug": "marta-rinaldi",
+            "confidence": 0.85
+          },
+          {
+            "token": "Paolo",
+            "slug": "paolo-bianchi",
+            "confidence": 0.85
+          },
+          {
+            "token": "Gaspard",
+            "slug": "gaspard-roux",
+            "confidence": 0.85
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-01_0931_marta-paolo-gaspard"
+      }
+    },
+    {
+      "stem": "Dec 1 at 09:31 Rinaldi Martin",
+      "mtime": "2026-12-02T08:00:00Z",
+      "expected": {
+        "matched": true,
+        "recorded_at": "2026-12-01T09:31",
+        "year_source": "mtime",
+        "tokens": [
+          "Rinaldi",
+          "Martin"
+        ],
+        "ignored_tokens": [],
+        "participants": [
+          {
+            "token": "Rinaldi",
+            "slug": "marta-rinaldi",
+            "confidence": 0.8
+          },
+          {
+            "token": "Martin",
+            "slug": "frederique-martin",
+            "confidence": 0.8
+          }
+        ],
+        "unresolved": [],
+        "transcript_id": "2026-12-01_0931_rinaldi-martin"
+      }
+    }
+  ]
+}

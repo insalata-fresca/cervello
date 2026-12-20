@@ -1,0 +1,58 @@
+{
+  "idempotency_key": "march-02-correct",
+  "confirm": true,
+  "logged_at": "2026-03-01T09:00",
+  "logged_by": "claude",
+  "tool": "cervello_remember",
+  "evidence": [
+    {
+      "kind": "operator_statement",
+      "wording": "P reports to B, not A",
+      "said_at": "2026-03-01"
+    }
+  ],
+  "operations": [
+    {
+      "op": "correct",
+      "ref": "$s2",
+      "target": "{{march-01.results[0].statement}}",
+      "range": "whole",
+      "replacement": {
+        "subject": {
+          "key": {
+            "ns": "march",
+            "key": "P"
+          },
+          "create": {
+            "kind": "person"
+          }
+        },
+        "predicate": "reports_to",
+        "value": {
+          "entity": {
+            "key": {
+              "ns": "march",
+              "key": "B"
+            },
+            "create": {
+              "kind": "person"
+            }
+          }
+        },
+        "basis": "declared",
+        "certainty": "firm",
+        "valid": {
+          "from": {
+            "precision": "day",
+            "date": "2026-01-01"
+          },
+          "to": {
+            "precision": "last_seen",
+            "date": "2026-03-01"
+          },
+          "said_at": "2026-03-01"
+        }
+      }
+    }
+  ]
+}

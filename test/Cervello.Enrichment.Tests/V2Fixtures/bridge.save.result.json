@@ -1,0 +1,72 @@
+{
+  "status": "saved",
+  "transcript_id": "2026-12-01_0931_marta-paolo",
+  "transcript_status": "attributed",
+  "archive_dir": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo",
+  "wrote": [
+    {
+      "path": "transcripts/2026/2026-12-01_0931_marta-paolo.md",
+      "action": "created",
+      "commit": "<sha>"
+    },
+    {
+      "path": "map/timeline/2026-12.md",
+      "action": "created",
+      "commit": "<sha>"
+    },
+    {
+      "path": "map/people/marta-rinaldi.md",
+      "action": "updated",
+      "commit": "<sha>"
+    },
+    {
+      "path": "map/people/paolo-bianchi.md",
+      "action": "updated",
+      "commit": "<sha>"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_2026-12-01_0931_marta-paolo",
+      "action": "created"
+    },
+    {
+      "id": "ev_20261201T0931_593b9625",
+      "action": "created"
+    }
+  ],
+  "people": [
+    {
+      "slug": "marta-rinaldi",
+      "last_seen": "2026-12-01",
+      "aliases_added": []
+    },
+    {
+      "slug": "paolo-bianchi",
+      "last_seen": "2026-12-01",
+      "aliases_added": []
+    }
+  ],
+  "archive": [
+    {
+      "path": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo",
+      "action": "created"
+    },
+    {
+      "path": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo/attributed.md",
+      "action": "written"
+    },
+    {
+      "path": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo/decisions.json",
+      "action": "moved"
+    },
+    {
+      "path": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo/original.txt",
+      "action": "moved"
+    },
+    {
+      "path": "cervello/inbox/Dec 1 at 09.31 Marta Paolo.attributed.md",
+      "action": "deleted"
+    }
+  ]
+}

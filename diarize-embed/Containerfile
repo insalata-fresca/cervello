@@ -1,0 +1,76 @@
+# cervello-diarize-embed: contained Python ML sidecar for speaker diarization and voice embeddings.
+#
+# The single deliberate Python ML exception in the cervello data plane (DESIGN §5 stack
+# honesty; the llm-api is C#/.NET and cannot host PyTorch without a large rebuild -
+# E0.5 §5). Runs on the LLM host, bound to LOOPBACK ONLY (127.0.0.1:8500), fronted by the
+# llm-api reverse-proxy route POST /v1/enrich/diarize-embed. The engine on the engine host
+# NEVER calls this directly.
+#
+# ── ZERO RUNTIME EGRESS ──────────────────────────────────────────────────────────────
+# The pyannote speaker-diarization-3.1 pipeline (+ segmentation-3.0 + wespeaker embedding)
+# is BAKED at build time (bake_models.py, run below) into /opt/models/pyannote/*, with a
+# LOCAL config.yaml pointing at the baked checkpoints. The runtime process loads it OFFLINE
+# (HF_HUB_OFFLINE=1) - no Hugging Face fetch ever happens at request time. This is the
+# confinement requirement ("models baked at build time so there is zero runtime egress").
+#
+# ── GATED MODELS - HF TOKEN IS A BUILD-ONLY SECRET ───────────────────────────────────
+# pyannote's models are GATED on Hugging Face; downloading them needs an HF token. The token
+# is provided to `podman build` as a BuildKit secret (--secret id=hf_token,...) and is
+# mounted at /run/secrets/hf_token ONLY for the bake RUN below. It is NEVER an ARG/ENV, is
+# NOT written into any image layer, and is not logged. The runtime image is ungated + offline.
+#
+# ── STATELESS ────────────────────────────────────────────────────────────────────────
+# The service persists nothing: audio is decoded from an in-memory buffer via a private,
+# immediately-unlinked temp file and handed to pyannote as an in-memory waveform dict, then
+# deleted before the response returns (app.py). No audio/transcript/embedding is written to
+# any durable path.
+#
+# CPU-only: torch is installed from the PyTorch CPU wheel index (no CUDA in the image).
+
+FROM python:3.11-slim AS base
+
+# ffmpeg for audio decode (m4a/wav → 16 kHz mono PCM); libgomp for torch CPU threading.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ffmpeg libgomp1 ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+ENV PYANNOTE_MODEL_DIR=/opt/models/pyannote \
+    PYANNOTE_PIPELINE_CONFIG=/opt/models/pyannote/config.yaml \
+    HF_HOME=/opt/models/hf \
+    PYTHONUNBUFFERED=1 \
+    HF_HUB_OFFLINE=0
+
+WORKDIR /app
+COPY src/requirements.txt ./requirements.txt
+
+# CPU torch from the dedicated index (keeps CUDA out of the image); the rest from PyPI.
+RUN pip install --no-cache-dir \
+        --extra-index-url https://download.pytorch.org/whl/cpu \
+        -r requirements.txt
+
+# Bake the models into /opt/models/pyannote (build-time network only). The HF token is
+# mounted as a BuildKit secret (id=hf_token) ONLY for this RUN - it never lands in a layer.
+# bake_models.py reads it from /run/secrets/hf_token and writes a local, offline-loadable
+# pipeline config. After this layer the image carries the weights; runtime never fetches.
+COPY src/bake_models.py ./bake_models.py
+RUN --mount=type=secret,id=hf_token \
+    HF_TOKEN_FILE=/run/secrets/hf_token python bake_models.py
+
+COPY src/app.py ./app.py
+
+# Runtime confinement: models load offline from the baked pipeline config.
+ENV HF_HUB_OFFLINE=1 \
+    TRANSFORMERS_OFFLINE=1 \
+    DIARIZE_EMBED_HOST=127.0.0.1 \
+    DIARIZE_EMBED_PORT=8500 \
+    TORCH_NUM_THREADS=12
+
+# Non-root: the sidecar needs no privileges (loopback HTTP and in-memory inference).
+RUN useradd --system --no-create-home --uid 10026 diarize-embed \
+    && chown -R diarize-embed:diarize-embed /opt/models /app
+USER diarize-embed
+
+EXPOSE 8500
+# Single worker: the pipeline singleton is per-process; concurrency is bounded by the
+# CPUQuota on the Quadlet, not by extra workers (protects the host from unbounded inference).
+ENTRYPOINT ["uvicorn", "app:app", "--host", "127.0.0.1", "--port", "8500", "--workers", "1"]

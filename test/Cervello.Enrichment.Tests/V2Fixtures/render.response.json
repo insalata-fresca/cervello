@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "mode": "decisions",
+  "transcript_id": "2026-12-01_0931_marta-paolo",
+  "recorded_at": "2026-12-01T09:31",
+  "title": "Dec 1 at 09.31 Marta Paolo",
+  "transcript_status": "attributed",
+  "raw_sha256": "8b78bdd8e8eb8d9c388f5e500bc3b2526507c8d3f46afd95072b39adc68a7152",
+  "raw_bytes": 730,
+  "attributed_md": "---\nid: 2026-12-01_0931_marta-paolo\ntype: transcript\nrecorded_at: 2026-12-01T09:31\ntitle: \"Dec 1 at 09.31 Marta Paolo\"\nparticipants: [marta-rinaldi, paolo-bianchi]\nparticipants_unresolved: []\nsource: opencloud://cervello/transcripts/2026/2026-12-01_0931_marta-paolo/original.txt\nraw_sha256: 8b78bdd8e8eb8d9c388f5e500bc3b2526507c8d3f46afd95072b39adc68a7152\nstatus: attributed\n---\n\n# Dec 1 at 09.31 Marta Paolo\n\n**Summary.** Marta and Paolo agree to move the supplier contract signing to next Monday and to cut the travel budget line by ten percent.\n\n**Marta Rinaldi**\n\nGood morning Paolo, thanks for making time.\n\n**Paolo Bianchi**\n\nMorning Marta. I have the draft of the supplier contract ready.\n\n**Marta Rinaldi**\n\nGreat. Did Chiara Fontana review the penalty clause?\n\n**Paolo Bianchi**\n\nNot yet. Chiara is on leave until Thursday.\n\nI will chase her on Friday morning.\n\n**Marta Rinaldi**\n\nThen we move the signing to next Monday.\n\n**Paolo Bianchi**\n\nAgreed. I will also ask legal about the notice period.\n\n**Marta Rinaldi**\n\nPlease send me the revised numbers by noon tomorrow.\n\n**Paolo Bianchi**\n\nWill do. Anything else on the budget?\n\n**Marta Rinaldi**\n\nYes, the travel line is too high.\n\nPlease cut it by ten percent.\n\n**Paolo Bianchi**\n\nUnderstood. I will cut it and send both files together.\n\n**Marta Rinaldi**\n\nPerfect. Let us close here.\n",
+  "attributed_sha256": "6cc86d2adb23d338a6edd65a693aa23ec697d7029e87147ff887009abff06214",
+  "decisions_json": "{\n  \"version\": 1,\n  \"transcript_id\": \"2026-12-01_0931_marta-paolo\",\n  \"speakers\": [\n    {\n      \"speaker\": \"1\",\n      \"slug\": \"marta-rinaldi\",\n      \"name\": \"Marta Rinaldi\"\n    },\n    {\n      \"speaker\": \"2\",\n      \"slug\": \"paolo-bianchi\",\n      \"name\": \"Paolo Bianchi\"\n    }\n  ],\n  \"block_overrides\": [\n    {\n      \"block\": 7,\n      \"speaker\": \"1\"\n    }\n  ],\n  \"replacements\": [\n    {\n      \"find\": \"Kiara\",\n      \"replace\": \"Chiara\",\n      \"blocks\": null,\n      \"case_sensitive\": true\n    }\n  ],\n  \"participants\": [\n    \"marta-rinaldi\",\n    \"paolo-bianchi\"\n  ],\n  \"participants_unresolved\": [],\n  \"aliases\": [],\n  \"summary\": \"Marta and Paolo agree to move the supplier contract signing to next Monday and to cut the travel budget line by ten percent.\",\n  \"events\": [\n    {\n      \"kind\": \"decision\",\n      \"title\": \"Supplier contract signing moved to next Monday\",\n      \"text\": \"Marta Rinaldi and Paolo Bianchi agree to move the signing of the supplier contract to next Monday.\",\n      \"at\": \"2026-12-01T09:31\",\n      \"people\": [\n        \"marta-rinaldi\",\n        \"paolo-bianchi\"\n      ]\n    }\n  ]\n}\n",
+  "participants": [
+    "marta-rinaldi",
+    "paolo-bianchi"
+  ],
+  "participants_unresolved": [],
+  "aliases": [],
+  "summary": "Marta and Paolo agree to move the supplier contract signing to next Monday and to cut the travel budget line by ten percent.",
+  "events": [
+    {
+      "kind": "decision",
+      "title": "Supplier contract signing moved to next Monday",
+      "text": "Marta Rinaldi and Paolo Bianchi agree to move the signing of the supplier contract to next Monday.",
+      "at": "2026-12-01T09:31",
+      "people": [
+        "marta-rinaldi",
+        "paolo-bianchi"
+      ]
+    }
+  ],
+  "turns": 11,
+  "corrections": {
+    "applied": [
+      {
+        "index": 0,
+        "count": 2
+      }
+    ],
+    "unmatched": []
+  },
+  "warnings": [],
+  "filing": {
+    "archive_dir": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo",
+    "original": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo/original.txt",
+    "attributed": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo/attributed.md",
+    "decisions": "cervello/transcripts/2026/2026-12-01_0931_marta-paolo/decisions.json",
+    "audio": null,
+    "index_copy": "transcripts/2026/2026-12-01_0931_marta-paolo.md"
+  }
+}

@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <RootNamespace>Cervello.Watcher</RootNamespace>
+    <AssemblyName>Cervello.Watcher</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Expose internal seams (config parsers, stores, pairer, normalizer) to the
+         test project. -->
+    <InternalsVisibleTo Include="Cervello.Watcher.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Drive access is now via an existing `gdrive` MCP, called through
+         the MCP gateway (M6-refine: supersedes the read-only Google
+         service-account path - D1). The MCP-client (GatewayMcpClient) and the
+         per-agent machine-identity minter (AgentJwtMinter) come from the in-repo
+         Sinapsi.Mcp / Sinapsi.AgentJwt libraries via ProjectReference, mirroring
+         SageCouncil.Mcp's gemini/chatgpt members - so this server builds with no
+         private NuGet feed (only nuget.org) and NO Google.Apis.Drive dependency.
+         Npgsql is the on-CT Postgres data tier (public nuget.org package) - no
+         NATS client (invariant 3 / D8: this binary references NEITHER Sinapsi.Nats
+         NOR any NATS package). The manifest YAML is hand-rolled (no YamlDotNet)
+         for a deterministic, byte-stable append. -->
+    <ProjectReference Include="../../libs/Sinapsi.Mcp/Sinapsi.Mcp.csproj" />
+    <ProjectReference Include="../../libs/Sinapsi.AgentJwt/Sinapsi.AgentJwt.csproj" />
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+  </ItemGroup>
+
+</Project>

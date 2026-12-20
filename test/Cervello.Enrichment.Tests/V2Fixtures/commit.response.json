@@ -1,0 +1,49 @@
+{
+  "status": "committed",
+  "kept": null,
+  "transcript_id": "2026-12-01_0931_marta-paolo",
+  "wrote": [
+    {
+      "path": "transcripts/2026/2026-12-01_0931_marta-paolo.md",
+      "action": "created",
+      "commit": "<sha>"
+    },
+    {
+      "path": "map/timeline/2026-12.md",
+      "action": "created",
+      "commit": "<sha>"
+    },
+    {
+      "path": "map/people/marta-rinaldi.md",
+      "action": "updated",
+      "commit": "<sha>"
+    },
+    {
+      "path": "map/people/paolo-bianchi.md",
+      "action": "updated",
+      "commit": "<sha>"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_2026-12-01_0931_marta-paolo",
+      "action": "created"
+    },
+    {
+      "id": "ev_20261201T0931_593b9625",
+      "action": "created"
+    }
+  ],
+  "people": [
+    {
+      "slug": "marta-rinaldi",
+      "last_seen": "2026-12-01",
+      "aliases_added": []
+    },
+    {
+      "slug": "paolo-bianchi",
+      "last_seen": "2026-12-01",
+      "aliases_added": []
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "org_chart": {
+    "schema": 1,
+    "people": "named",
+    "about": "INVENTED fixture",
+    "site_codes": {
+      "VIE": "Vienna",
+      "PAR": "Paris",
+      "SIN": "Singapore"
+    }
+  },
+  "charts": [
+    {
+      "id": "alpha",
+      "label": "Alpha Desk",
+      "source": {
+        "file": "data.alpha.json.txt",
+        "last_modified": "2026-10-12T07:26:13Z",
+        "sha256": "c0bc299ab91da8a75fd080b02579023d80d78037c061701fd2befb9afe6dcf0e"
+      },
+      "root": {
+        "id": "alpha",
+        "title": "Alpha Desk",
+        "path": "Alpha Desk",
+        "depth": 0,
+        "members": [
+          {
+            "name": "Marta Quill",
+            "job": "Head of Alpha Desk",
+            "site": "VIE",
+            "contract": "permanent",
+            "external": false,
+            "head": true
+          }
+        ],
+        "units": [
+          {
+            "id": "u-a1",
+            "title": "Analytics",
+            "path": "Alpha Desk / Analytics",
+            "depth": 1,
+            "members": [
+              {
+                "name": "Iris Valdez",
+                "job": "Analytics Lead",
+                "site": "VIE",
+                "contract": "permanent",
+                "external": false,
+                "head": true
+              },
+              {
+                "name": "Tomas Berg",
+                "job": "Analyst",
+                "site": "VIE",
+                "contract": "permanent",
+                "external": false,
+                "head": false
+              },
+              {
+                "name": "Noor Fenwick",
+                "job": "Analyst",
+                "site": "PAR",
+                "contract": "fixed_term",
+                "external": false,
+                "head": false
+              }
+            ],
+            "units": []
+          },
+          {
+            "id": "u-a2",
+            "title": "Operations",
+            "path": "Alpha Desk / Operations",
+            "depth": 1,
+            "members": [
+              {
+                "name": "Dario Lenz",
+                "job": "Operations Lead",
+                "site": "VIE",
+                "contract": "permanent",
+                "external": false,
+                "head": true
+              },
+              {
+                "name": "Jo Marek",
+                "job": "Operator",
+                "site": "VIE",
+                "contract": "service_provider",
+                "external": true,
+                "head": false
+              },
+              {
+                "name": "Tomas Lindqvist",
+                "job": "Operator",
+                "site": "VIE",
+                "contract": "permanent",
+                "external": false,
+                "head": false
+              }
+            ],
+            "units": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "beta",
+      "label": "Beta Desk",
+      "source": {
+        "file": "data.beta.json.txt",
+        "last_modified": "2026-10-12T08:01:00Z",
+        "sha256": "64a11b75402baf95531bb17f947f68a2e9a56999388240f2dead7ae6b6814b84"
+      },
+      "root": {
+        "id": "beta",
+        "title": "Beta Desk",
+        "path": "Beta Desk",
+        "depth": 0,
+        "members": [
+          {
+            "name": "Wanda Oyelaran",
+            "job": "Head of Beta Desk",
+            "site": "SIN",
+            "contract": "permanent",
+            "external": false,
+            "head": true
+          }
+        ],
+        "units": [
+          {
+            "id": "u-b1",
+            "title": "Quant",
+            "path": "Beta Desk / Quant",
+            "depth": 1,
+            "members": [
+              {
+                "name": "Iris Valdez",
+                "job": "Quant Analyst",
+                "site": "SIN",
+                "contract": "permanent",
+                "external": false,
+                "head": false
+              },
+              {
+                "name": "Pavel Rho",
+                "job": "Quant Lead",
+                "site": "SIN",
+                "contract": "permanent",
+                "external": false,
+                "head": true
+              },
+              {
+                "name": "Ines Calloway",
+                "job": "Quant",
+                "site": "SIN",
+                "contract": "fixed_term",
+                "external": false,
+                "head": false
+              }
+            ],
+            "units": []
+          },
+          {
+            "id": "u-b2",
+            "title": "Risk",
+            "path": "Beta Desk / Risk",
+            "depth": 1,
+            "members": [
+              {
+                "name": "Jo Marek",
+                "job": "Risk Controller",
+                "site": "SIN",
+                "contract": "permanent",
+                "external": false,
+                "head": false
+              },
+              {
+                "name": "Henrik Sato",
+                "job": "Risk Lead",
+                "site": "SIN",
+                "contract": "permanent",
+                "external": false,
+                "head": true
+              },
+              {
+                "name": "Lea Abate",
+                "job": "Risk Analyst",
+                "site": "SIN",
+                "contract": "permanent",
+                "external": false,
+                "head": false
+              }
+            ],
+            "units": []
+          }
+        ]
+      }
+    }
+  ]
+}

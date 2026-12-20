@@ -1,0 +1,16 @@
+{
+  "status": "committed",
+  "revision": 5,
+  "replayed": false,
+  "ids_final": true,
+  "results": [
+    {
+      "index": 0,
+      "op": "undo",
+      "action": "created",
+      "undo_of": 4
+    }
+  ],
+  "conflicts": [],
+  "warnings": []
+}

@@ -1,0 +1,139 @@
+{
+  "status": "ok",
+  "reopened": false,
+  "title": {
+    "raw": "Dec 1 at 09.31 Marta Paolo",
+    "matched": true,
+    "recorded_at": "2026-12-01T09:31",
+    "year": 2026,
+    "year_source": "mtime"
+  },
+  "transcript_id": "2026-12-01_0931_marta-paolo",
+  "participants": [
+    {
+      "token": "Marta",
+      "slug": "marta-rinaldi",
+      "name": "Marta Rinaldi",
+      "resolution": "auto",
+      "confidence": 0.85,
+      "why": "tier 3 first-name: 'marta' is first word of name 'Marta Rinaldi'"
+    },
+    {
+      "token": "Paolo",
+      "slug": "paolo-bianchi",
+      "name": "Paolo Bianchi",
+      "resolution": "auto",
+      "confidence": 0.85,
+      "why": "tier 3 first-name: 'paolo' is first word of name 'Paolo Bianchi'"
+    }
+  ],
+  "unresolved": [],
+  "ignored_tokens": [],
+  "raw": {
+    "bytes": 730,
+    "sha256": "8b78bdd8e8eb8d9c388f5e500bc3b2526507c8d3f46afd95072b39adc68a7152",
+    "blocks": 12,
+    "words": 103,
+    "has_speaker_labels": true
+  },
+  "speakers": [
+    {
+      "key": "1",
+      "speaker": "1",
+      "blocks": 6,
+      "words": 41,
+      "share": 0.4,
+      "first_block": 1,
+      "sample": "Good morning Paolo, thanks for making time."
+    },
+    {
+      "key": "2",
+      "speaker": "2",
+      "blocks": 6,
+      "words": 62,
+      "share": 0.6,
+      "first_block": 2,
+      "sample": "Morning Marta. I have the draft of the supplier contract ready."
+    }
+  ],
+  "blocks": [
+    {
+      "n": 1,
+      "speaker": "1",
+      "words": 7,
+      "text": "Good morning Paolo, thanks for making time."
+    },
+    {
+      "n": 2,
+      "speaker": "2",
+      "words": 11,
+      "text": "Morning Marta. I have the draft of the supplier contract ready."
+    },
+    {
+      "n": 3,
+      "speaker": "1",
+      "words": 8,
+      "text": "Great. Did Kiara Fontana review the penalty clause?"
+    },
+    {
+      "n": 4,
+      "speaker": "2",
+      "words": 15,
+      "text": "Not yet. Kiara is on leave until Thursday.\n\nI will chase her on Friday morning."
+    },
+    {
+      "n": 5,
+      "speaker": "1",
+      "words": 8,
+      "text": "Then we move the signing to next Monday."
+    },
+    {
+      "n": 6,
+      "speaker": "2",
+      "words": 10,
+      "text": "Agreed. I will also ask legal about the notice period."
+    },
+    {
+      "n": 7,
+      "speaker": "2",
+      "words": 9,
+      "text": "Please send me the revised numbers by noon tomorrow."
+    },
+    {
+      "n": 8,
+      "speaker": "2",
+      "words": 7,
+      "text": "Will do. Anything else on the budget?"
+    },
+    {
+      "n": 9,
+      "speaker": "1",
+      "words": 7,
+      "text": "Yes, the travel line is too high."
+    },
+    {
+      "n": 10,
+      "speaker": "1",
+      "words": 6,
+      "text": "Please cut it by ten percent."
+    },
+    {
+      "n": 11,
+      "speaker": "2",
+      "words": 10,
+      "text": "Understood. I will cut it and send both files together."
+    },
+    {
+      "n": 12,
+      "speaker": "1",
+      "words": 5,
+      "text": "Perfect. Let us close here."
+    }
+  ],
+  "existing": {
+    "indexed": false,
+    "status": null,
+    "raw_matches": null
+  },
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+{
+  "idempotency_key": "march-04-undo-limited",
+  "confirm": true,
+  "logged_at": "2026-03-15T09:00",
+  "logged_by": "claude",
+  "tool": "cervello_remember",
+  "acknowledge_dependents": [
+    3
+  ],
+  "evidence": [
+    {
+      "kind": "operator_statement",
+      "wording": "undo the correction, but P stays with C from March 5",
+      "said_at": "2026-03-15"
+    }
+  ],
+  "operations": [
+    {
+      "op": "undo",
+      "change_set": 2,
+      "restore_limits": [
+        {
+          "retraction": "{{march-02.results[0].retraction}}",
+          "range": {
+            "from": null,
+            "to": "2026-03-05"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "idempotency_key": "fx-merge-0001",
+  "confirm": true,
+  "operations": [
+    {
+      "op": "merge",
+      "a": "e_0000000000000000000000000000a002",
+      "b": "e_0000000000000000000000000000b002",
+      "reason": "same name",
+      "evidence": [
+        {
+          "kind": "agent_inference",
+          "premises": [
+            "s_0000000000000000000000000000100d",
+            "s_00000000000000000000000000001046"
+          ],
+          "rationale": "equal normalised full name"
+        }
+      ]
+    }
+  ],
+  "logged_at": "2026-12-02T09:12",
+  "logged_by": "claude",
+  "tool": "cervello_remember"
+}

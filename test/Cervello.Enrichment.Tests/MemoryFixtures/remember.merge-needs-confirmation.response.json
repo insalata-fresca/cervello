@@ -1,0 +1,16 @@
+{
+  "status": "confirmation_required",
+  "revision": 3,
+  "requests": [
+    {
+      "op_index": 0,
+      "code": "identity_change",
+      "needs": "operator_statement",
+      "entities": [
+        "e_0000000000000000000000000000a002",
+        "e_0000000000000000000000000000b002"
+      ],
+      "question": "Are e_0000000000000000000000000000a002 (Iris Valdez, chart alpha) and e_0000000000000000000000000000b002 (Iris Valdez, chart beta) the same person?"
+    }
+  ]
+}

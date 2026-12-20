@@ -1,0 +1,22 @@
+{
+  "idempotency_key": "fx-merge-0002",
+  "confirm": true,
+  "operations": [
+    {
+      "op": "merge",
+      "a": "e_0000000000000000000000000000a002",
+      "b": "e_0000000000000000000000000000b002",
+      "reason": "confirmed",
+      "evidence": [
+        {
+          "kind": "operator_statement",
+          "wording": "yes, it is the same Iris",
+          "said_at": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "logged_at": "2026-12-02T09:12",
+  "logged_by": "claude",
+  "tool": "cervello_remember"
+}

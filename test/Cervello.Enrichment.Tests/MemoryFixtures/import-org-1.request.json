@@ -1,0 +1,16 @@
+{
+  "import_key": "org-2026-10-12",
+  "dry_run": false,
+  "repo_path": "org/org_chart.json",
+  "expected_sha256": "90a459e47341a8ed76c83e81908c6561cc8d9839562cd6b0100f8be794b2372c",
+  "complete_scopes": [
+    "alpha"
+  ],
+  "operator": {
+    "chart": "alpha",
+    "name": "Tomas Berg",
+    "unit_title": "Analytics"
+  },
+  "logged_by": "other",
+  "logged_at": "2026-12-02T09:00"
+}

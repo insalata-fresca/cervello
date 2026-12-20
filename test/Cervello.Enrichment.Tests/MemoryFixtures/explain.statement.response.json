@@ -1,0 +1,96 @@
+{
+  "revision": 3,
+  "statement": {
+    "id": "s_0000000000000000000000000000100f",
+    "subject": "e_0000000000000000000000000000a002",
+    "polarity": "affirmed",
+    "value": {
+      "text": "Analytics Lead"
+    },
+    "qualifiers": {
+      "scope": "chart:alpha/unit:u-a1"
+    },
+    "basis": "declared",
+    "certainty": "firm",
+    "review": "accepted",
+    "authoritative": true,
+    "time": {
+      "from": {
+        "precision": "unknown"
+      },
+      "to": {
+        "precision": "last_seen",
+        "date": "2026-10-12"
+      },
+      "wording": null,
+      "said_at": null,
+      "anchor": "2026-10-12",
+      "class": "possible",
+      "reason": "carried"
+    },
+    "evidence": [
+      {
+        "id": "<id:n>",
+        "kind": "source_record",
+        "observed_on": "2026-10-12",
+        "import": "i_00000000000000000000000000005001",
+        "record_key": "alpha|u-a1|iris valdez|0",
+        "path": "members/alpha|u-a1|iris valdez|0",
+        "original": {
+          "name": "Iris Valdez",
+          "job": "Analytics Lead",
+          "site": "VIE",
+          "contract": "permanent",
+          "external": false,
+          "head": true
+        }
+      }
+    ],
+    "corrects": null,
+    "retracted": null
+  },
+  "history": [
+    {
+      "revision": 1,
+      "recorded_at": "2026-12-02T09:00:00.000000Z",
+      "action": "asserted",
+      "detail": {
+        "id": "s_0000000000000000000000000000100f"
+      }
+    },
+    {
+      "revision": 1,
+      "recorded_at": "2026-12-02T09:00:00.000000Z",
+      "action": "evidence_added",
+      "detail": {
+        "id": "<id:n>",
+        "kind": "source_record"
+      }
+    },
+    {
+      "revision": 1,
+      "recorded_at": "2026-12-02T09:00:00.000000Z",
+      "action": "review_accepted",
+      "detail": {
+        "id": "<id:w>",
+        "reason": null
+      }
+    }
+  ],
+  "corrected_by": [],
+  "corrects": null,
+  "review_history": [
+    {
+      "revision": 1,
+      "state": "accepted"
+    }
+  ],
+  "retractions": [],
+  "change_set": {
+    "revision": 1,
+    "interface": "import",
+    "tool": "import.org-chart",
+    "kind": "import",
+    "undo_of": null
+  }
+}

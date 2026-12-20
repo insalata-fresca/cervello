@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <RootNamespace>Cervello.Enrichment</RootNamespace>
+    <AssemblyName>Cervello.Enrichment</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- built-in fallback texts of the v2 guides (contract 6.1); the repo copy guide/<task>.md wins when present -->
+    <EmbeddedResource Include="V2/Guides/*.md" />
+    <!-- the knowledge layer DDL (schema mem), embedded as migration 001 (contract cervello-memoria section 12.1) -->
+    <EmbeddedResource Include="Memory/Sql/*.sql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Cervello.Enrichment.Tests" />
+    <InternalsVisibleTo Include="Cervello.Enrichment.Host.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- L1 (live adapters + DI composition root): the engine gains its live adapters behind
+         the existing port seams (GatewayDiarizeEmbedClient/LlmApiCorrectionLlm → llm-api,
+         SpeachesTranscribeClient/SpeachesReAsrClient → speaches, Pg* stores → the engine host pgvector,
+         ForgejoMapPrWriter → owner/cervello-map). Like Cervello.Watcher (invariant 3 / D8) this
+         binary references NEITHER Sinapsi.Nats NOR any NATS package - the enrichment plane
+         never touches the shared bus.
+
+         Data tier: Npgsql (public nuget.org) - the same 8.0.3 the Watcher + Indexer use;
+         pgvector is spoken as a text literal cast ::vector in SQL (no Pgvector package, the
+         Indexer's established convention). HTTP: Microsoft.Extensions.Http registers the typed
+         GatewayDiarizeEmbedClient / LlmApiCorrectionLlm / speaches clients with a configured
+         HttpClient. Bearer minting is the in-repo Sinapsi.AgentJwt (agent-free machine
+         identity), same as the Watcher - the bearer is resolved at RUNTIME on-CT, never from
+         agent context. -->
+    <!-- V4 (voiceprint-naming sample generation) added a ProjectReference to Sinapsi.Mcp
+         (GdriveVoiceSampleUploader calls the gdrive MCP's create_folder/upload_file/delete_file
+         tools through the MCP gateway, reusing the SAME GatewayMcpClient
+         Cervello.Watcher's McpGdriveClient already depends on). Sinapsi.Mcp -> ModelContextProtocol
+         1.3.0 transitively requires Microsoft.Extensions.{Logging,DependencyInjection}.Abstractions /
+         Options >= 10.0.7 (the same versions Cervello.Watcher - a Sdk.Web project with no explicit
+         pins - already resolves to); bumped these three explicit pins from 8.0.x to 10.0.7 to match
+         and avoid an NU1605 package-downgrade error. Microsoft.Extensions.Http has no matching 10.0.7
+         release on nuget.org as of this build - left at its prior compatible version; the higher
+         Abstractions packages satisfy its own minimum requirement. -->
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.7" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.7" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.7" />
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+    <ProjectReference Include="../../libs/Sinapsi.AgentJwt/Sinapsi.AgentJwt.csproj" />
+    <ProjectReference Include="../../libs/Sinapsi.Mcp/Sinapsi.Mcp.csproj" />
+  </ItemGroup>
+
+</Project>

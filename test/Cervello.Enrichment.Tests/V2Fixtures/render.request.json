@@ -1,0 +1,58 @@
+{
+  "title": "Dec 1 at 09.31 Marta Paolo",
+  "mtime": "2026-12-02T08:00:00Z",
+  "text": "[Speaker 1]\nGood morning Paolo, thanks for making time.\n\n[Speaker 2]\nMorning Marta. I have the draft of the supplier contract ready.\n\n[Speaker 1]\nGreat. Did Kiara Fontana review the penalty clause?\n\n[Speaker 2]\nNot yet. Kiara is on leave until Thursday.\n\nI will chase her on Friday morning.\n\n[Speaker 1]\nThen we move the signing to next Monday.\n\n[Speaker 2]\nAgreed. I will also ask legal about the notice period.\n\n[Speaker 2]\nPlease send me the revised numbers by noon tomorrow.\n\n[Speaker 2]\nWill do. Anything else on the budget?\n\n[Speaker 1]\nYes, the travel line is too high.\n\n[Speaker 1]\nPlease cut it by ten percent.\n\n[Speaker 2]\nUnderstood. I will cut it and send both files together.\n\n[Speaker 1]\nPerfect. Let us close here.\n",
+  "mode": "decisions",
+  "decisions": {
+    "version": 1,
+    "transcript_id": "2026-12-01_0931_marta-paolo",
+    "speakers": [
+      {
+        "speaker": "1",
+        "slug": "marta-rinaldi",
+        "name": "Marta Rinaldi"
+      },
+      {
+        "speaker": "2",
+        "slug": "paolo-bianchi",
+        "name": "Paolo Bianchi"
+      }
+    ],
+    "block_overrides": [
+      {
+        "block": 7,
+        "speaker": "1"
+      }
+    ],
+    "replacements": [
+      {
+        "find": "Kiara",
+        "replace": "Chiara",
+        "blocks": null,
+        "case_sensitive": true
+      }
+    ],
+    "participants": [
+      "marta-rinaldi",
+      "paolo-bianchi"
+    ],
+    "participants_unresolved": [],
+    "aliases": [],
+    "summary": "Marta and Paolo agree to move the supplier contract signing to next Monday and to cut the travel budget line by ten percent.",
+    "events": [
+      {
+        "kind": "decision",
+        "title": "Supplier contract signing moved to next Monday",
+        "text": "Marta Rinaldi and Paolo Bianchi agree to move the signing of the supplier contract to next Monday.",
+        "at": "2026-12-01T09:31",
+        "people": [
+          "marta-rinaldi",
+          "paolo-bianchi"
+        ]
+      }
+    ]
+  },
+  "clean_text": null,
+  "transcript_id": null,
+  "audio_ext": null
+}

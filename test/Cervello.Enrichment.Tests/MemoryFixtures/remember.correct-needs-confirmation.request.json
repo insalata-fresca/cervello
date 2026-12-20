@@ -1,0 +1,32 @@
+{
+  "idempotency_key": "fx-correct-0001",
+  "confirm": true,
+  "operations": [
+    {
+      "op": "correct",
+      "target": "s_0000000000000000000000000000101c",
+      "range": "whole",
+      "replacement": {
+        "subject": "e_0000000000000000000000000000a004",
+        "predicate": "job_title",
+        "value": {
+          "text": "Senior Analyst"
+        },
+        "basis": "declared",
+        "certainty": "likely"
+      },
+      "evidence": [
+        {
+          "kind": "agent_inference",
+          "premises": [
+            "s_0000000000000000000000000000101c"
+          ],
+          "rationale": "a note mentions a promotion"
+        }
+      ]
+    }
+  ],
+  "logged_at": "2026-12-02T09:12",
+  "logged_by": "claude",
+  "tool": "cervello_remember"
+}

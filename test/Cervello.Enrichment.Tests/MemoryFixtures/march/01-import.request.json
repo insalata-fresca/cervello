@@ -1,0 +1,86 @@
+{
+  "idempotency_key": "march-01-import",
+  "confirm": true,
+  "logged_at": "2026-02-01T09:00",
+  "logged_by": "other",
+  "tool": "cervello_remember",
+  "evidence": [
+    {
+      "kind": "operator_statement",
+      "wording": "import: P reports to A",
+      "said_at": "2026-02-01"
+    }
+  ],
+  "operations": [
+    {
+      "op": "relate",
+      "ref": "$a",
+      "subject": {
+        "key": {
+          "ns": "march",
+          "key": "P"
+        },
+        "create": {
+          "kind": "person"
+        }
+      },
+      "predicate": "reports_to",
+      "object": {
+        "key": {
+          "ns": "march",
+          "key": "A"
+        },
+        "create": {
+          "kind": "person"
+        }
+      },
+      "basis": "declared",
+      "certainty": "firm",
+      "valid": {
+        "from": {
+          "precision": "day",
+          "date": "2026-01-01"
+        },
+        "to": {
+          "precision": "last_seen",
+          "date": "2026-02-01"
+        },
+        "said_at": "2026-02-01"
+      }
+    },
+    {
+      "op": "assert",
+      "subject": {
+        "key": {
+          "ns": "march",
+          "key": "B"
+        },
+        "create": {
+          "kind": "person"
+        }
+      },
+      "predicate": "name",
+      "value": {
+        "text": "B"
+      },
+      "basis": "declared"
+    },
+    {
+      "op": "assert",
+      "subject": {
+        "key": {
+          "ns": "march",
+          "key": "C"
+        },
+        "create": {
+          "kind": "person"
+        }
+      },
+      "predicate": "name",
+      "value": {
+        "text": "C"
+      },
+      "basis": "declared"
+    }
+  ]
+}

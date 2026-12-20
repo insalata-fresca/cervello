@@ -1,0 +1,15 @@
+{
+  "status": "confirmation_required",
+  "revision": 3,
+  "requests": [
+    {
+      "op_index": 0,
+      "code": "confirmed_statement",
+      "needs": "operator_statement_or_document",
+      "question": "Is the job title of e_0000000000000000000000000000a004 really Senior Analyst now?",
+      "entities": [
+        "e_0000000000000000000000000000a004"
+      ]
+    }
+  ]
+}

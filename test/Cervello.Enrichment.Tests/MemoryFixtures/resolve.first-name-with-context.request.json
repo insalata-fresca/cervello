@@ -1,0 +1,12 @@
+{
+  "texts": [
+    "Tomas"
+  ],
+  "kind": "person",
+  "context_entities": [
+    "e_0000000000000000000000000000a005"
+  ],
+  "meeting_date": "2026-12-01",
+  "meeting_event": "e_0000000000000000000000000000d006",
+  "limit": 5
+}

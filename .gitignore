@@ -1,0 +1,11 @@
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+.vscode/
+__pycache__/
+.pytest_cache/
+.venv/
+*.env
+!*.env.example

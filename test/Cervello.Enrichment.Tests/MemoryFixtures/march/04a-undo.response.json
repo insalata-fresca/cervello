@@ -1,0 +1,29 @@
+{
+  "status": "confirmation_required",
+  "revision": 3,
+  "requests": [
+    {
+      "op_index": 0,
+      "code": "dependents",
+      "needs": "acknowledge_dependents_and_restore_limits",
+      "dependents": [
+        {
+          "revision": 3,
+          "reason": "retracts_statement"
+        }
+      ],
+      "overlaps": [
+        {
+          "retraction": "{{march-02.results[0].retraction}}",
+          "statement": "{{march-01.results[0].statement}}",
+          "later_revision": 3,
+          "range": {
+            "from": "2026-03-05",
+            "to": null
+          }
+        }
+      ],
+      "question": "Revision 3 acts on a statement written by revision 2 and overlaps the restoration of the earlier manager from 2026-03-05. Restore only before that date?"
+    }
+  ]
+}

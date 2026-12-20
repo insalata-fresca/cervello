@@ -1,0 +1,19 @@
+{
+  "transcript_id": "2026-12-01_0931_marta-paolo",
+  "recorded_at": "2026-12-01T09:31",
+  "title": "Dec 1 at 09.31 Marta Paolo",
+  "status": "needs_review",
+  "raw_sha256": "8b78bdd8e8eb8d9c388f5e500bc3b2526507c8d3f46afd95072b39adc68a7152",
+  "attributed_md": "---\nid: 2026-12-01_0931_marta-paolo\ntype: transcript\nrecorded_at: 2026-12-01T09:31\ntitle: \"Dec 1 at 09.31 Marta Paolo\"\nparticipants: [marta-rinaldi, paolo-bianchi]\nparticipants_unresolved: []\nsource: opencloud://cervello/transcripts/2026/2026-12-01_0931_marta-paolo/original.txt\nraw_sha256: 8b78bdd8e8eb8d9c388f5e500bc3b2526507c8d3f46afd95072b39adc68a7152\nstatus: needs_review\n---\n\n# Dec 1 at 09.31 Marta Paolo\n\n**Speaker 1**\n\nGood morning Paolo, thanks for making time.\n\n**Speaker 2**\n\nMorning Marta. I have the draft of the supplier contract ready.\n\n**Speaker 1**\n\nGreat. Did Kiara Fontana review the penalty clause?\n\n**Speaker 2**\n\nNot yet. Kiara is on leave until Thursday.\n\nI will chase her on Friday morning.\n\n**Speaker 1**\n\nThen we move the signing to next Monday.\n\n**Speaker 2**\n\nAgreed. I will also ask legal about the notice period.\n\nPlease send me the revised numbers by noon tomorrow.\n\nWill do. Anything else on the budget?\n\n**Speaker 1**\n\nYes, the travel line is too high.\n\nPlease cut it by ten percent.\n\n**Speaker 2**\n\nUnderstood. I will cut it and send both files together.\n\n**Speaker 1**\n\nPerfect. Let us close here.\n",
+  "participants": [
+    "marta-rinaldi",
+    "paolo-bianchi"
+  ],
+  "participants_unresolved": [],
+  "aliases": [],
+  "summary": null,
+  "events": [],
+  "logged_by": "claude",
+  "tool": "cervello_inbox_process",
+  "logged_at": "2026-12-02T09:12"
+}

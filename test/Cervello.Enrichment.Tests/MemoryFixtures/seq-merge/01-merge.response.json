@@ -1,0 +1,17 @@
+{
+  "status": "committed",
+  "revision": 4,
+  "replayed": false,
+  "ids_final": true,
+  "results": [
+    {
+      "index": 0,
+      "op": "merge",
+      "action": "created",
+      "review": "<id:w>",
+      "statement": "s_00000000000000000000000000001072"
+    }
+  ],
+  "conflicts": [],
+  "warnings": []
+}

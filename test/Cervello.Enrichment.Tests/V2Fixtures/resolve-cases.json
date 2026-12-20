@@ -1,0 +1,580 @@
+{
+  "clock": "2026-12-02T09:12",
+  "store": "people/ and timeline/ of this folder",
+  "cases": [
+    {
+      "request": {
+        "names": [
+          "Paolo"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Paolo",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "paolo-bianchi",
+                "name": "Paolo Bianchi",
+                "tier": 3,
+                "confidence": 0.85,
+                "why": "tier 3 first-name: 'paolo' is first word of name 'Paolo Bianchi'"
+              },
+              {
+                "slug": "paola-conti",
+                "name": "Paola Conti",
+                "tier": 6,
+                "confidence": 0.55,
+                "why": "tier 6 edit: 'paolo' is 1 edit(s) from word 'paola' of name 'Paola Conti'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Fred"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Fred",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "frederic-aubert",
+                "name": "Frédéric Aubert",
+                "tier": 1,
+                "confidence": 1.0,
+                "why": "tier 1 exact: 'Fred' equals alias 'Fred'"
+              },
+              {
+                "slug": "frederique-martin",
+                "name": "Frédérique Martin",
+                "tier": 5,
+                "confidence": 0.7,
+                "why": "tier 5 prefix: 'fred' starts word 'frederique' of name 'Frédérique Martin'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Fre"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Fre",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "frederique-martin",
+                "name": "Frédérique Martin",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'fre' starts word 'frederique' of name 'Frédérique Martin'; 1 other candidate(s) at tier 5"
+              },
+              {
+                "slug": "frederic-aubert",
+                "name": "Frédéric Aubert",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'fre' starts word 'frederic' of name 'Frédéric Aubert'; 1 other candidate(s) at tier 5"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Silvan"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Silvan",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "silvano-moretti",
+                "name": "Silvano Moretti",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'silvan' starts word 'silvano' of name 'Silvano Moretti'; 1 other candidate(s) at tier 5"
+              },
+              {
+                "slug": "silvana-rossi",
+                "name": "Silvana Rossi",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'silvan' starts word 'silvana' of name 'Silvana Rossi'; 1 other candidate(s) at tier 5"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Silvan",
+          "Stig"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Silvan",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "silvano-moretti",
+                "name": "Silvano Moretti",
+                "tier": 5,
+                "confidence": 0.6,
+                "why": "tier 5 prefix: 'silvan' starts word 'silvano' of name 'Silvano Moretti'; co-occurs with stig-keller; 1 other candidate(s) at tier 5"
+              },
+              {
+                "slug": "silvana-rossi",
+                "name": "Silvana Rossi",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'silvan' starts word 'silvana' of name 'Silvana Rossi'; 1 other candidate(s) at tier 5"
+              }
+            ]
+          },
+          {
+            "query": "Stig",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "stig-keller",
+                "name": "Stig Keller",
+                "tier": 3,
+                "confidence": 0.9,
+                "why": "tier 3 first-name: 'stig' is first word of name 'Stig Keller'; co-occurs with silvano-moretti"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Zzyzx"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Zzyzx",
+            "resolution": "none",
+            "candidates": []
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Marta Rinaldi"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Marta Rinaldi",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 1,
+                "confidence": 1.0,
+                "why": "tier 1 exact: 'Marta Rinaldi' equals name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "marta rinaldi"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "marta rinaldi",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 2,
+                "confidence": 0.95,
+                "why": "tier 2 folded: 'marta rinaldi' equals folded name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Frédéric"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Frédéric",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "frederic-aubert",
+                "name": "Frédéric Aubert",
+                "tier": 3,
+                "confidence": 0.85,
+                "why": "tier 3 first-name: 'frederic' is first word of name 'Frédéric Aubert'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Rinaldi"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Rinaldi",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 4,
+                "confidence": 0.8,
+                "why": "tier 4 surname: 'rinaldi' is last word of name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Martin"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Martin",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "frederique-martin",
+                "name": "Frédérique Martin",
+                "tier": 4,
+                "confidence": 0.8,
+                "why": "tier 4 surname: 'martin' is last word of name 'Frédérique Martin'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Aubert",
+          "Fred"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Aubert",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "frederic-aubert",
+                "name": "Frédéric Aubert",
+                "tier": 4,
+                "confidence": 0.8,
+                "why": "tier 4 surname: 'aubert' is last word of name 'Frédéric Aubert'"
+              }
+            ]
+          },
+          {
+            "query": "Fred",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "frederic-aubert",
+                "name": "Frédéric Aubert",
+                "tier": 1,
+                "confidence": 1.0,
+                "why": "tier 1 exact: 'Fred' equals alias 'Fred'"
+              },
+              {
+                "slug": "frederique-martin",
+                "name": "Frédérique Martin",
+                "tier": 5,
+                "confidence": 0.7,
+                "why": "tier 5 prefix: 'fred' starts word 'frederique' of name 'Frédérique Martin'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Paolo",
+          "Marta"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Paolo",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "paolo-bianchi",
+                "name": "Paolo Bianchi",
+                "tier": 3,
+                "confidence": 0.85,
+                "why": "tier 3 first-name: 'paolo' is first word of name 'Paolo Bianchi'"
+              },
+              {
+                "slug": "paola-conti",
+                "name": "Paola Conti",
+                "tier": 6,
+                "confidence": 0.55,
+                "why": "tier 6 edit: 'paolo' is 1 edit(s) from word 'paola' of name 'Paola Conti'"
+              }
+            ]
+          },
+          {
+            "query": "Marta",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 3,
+                "confidence": 0.85,
+                "why": "tier 3 first-name: 'marta' is first word of name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Silvan"
+        ],
+        "context_slugs": [
+          "stig-keller"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Silvan",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "silvano-moretti",
+                "name": "Silvano Moretti",
+                "tier": 5,
+                "confidence": 0.6,
+                "why": "tier 5 prefix: 'silvan' starts word 'silvano' of name 'Silvano Moretti'; co-occurs with stig-keller; 1 other candidate(s) at tier 5"
+              },
+              {
+                "slug": "silvana-rossi",
+                "name": "Silvana Rossi",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'silvan' starts word 'silvana' of name 'Silvana Rossi'; 1 other candidate(s) at tier 5"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Fre"
+        ],
+        "limit": 1
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Fre",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "frederique-martin",
+                "name": "Frédérique Martin",
+                "tier": 5,
+                "confidence": 0.55,
+                "why": "tier 5 prefix: 'fre' starts word 'frederique' of name 'Frédérique Martin'; 1 other candidate(s) at tier 5"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Mrta"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Mrta",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 6,
+                "confidence": 0.55,
+                "why": "tier 6 edit: 'mrta' is 1 edit(s) from word 'marta' of name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "  Marta   Rinaldi "
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "  Marta   Rinaldi ",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 2,
+                "confidence": 0.95,
+                "why": "tier 2 folded: 'marta rinaldi' equals folded name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "MARTA"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "MARTA",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "marta-rinaldi",
+                "name": "Marta Rinaldi",
+                "tier": 3,
+                "confidence": 0.85,
+                "why": "tier 3 first-name: 'marta' is first word of name 'Marta Rinaldi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Rossi"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Rossi",
+            "resolution": "auto",
+            "candidates": [
+              {
+                "slug": "silvana-rossi",
+                "name": "Silvana Rossi",
+                "tier": 4,
+                "confidence": 0.8,
+                "why": "tier 4 surname: 'rossi' is last word of name 'Silvana Rossi'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "names": [
+          "Pon"
+        ]
+      },
+      "expected": {
+        "results": [
+          {
+            "query": "Pon",
+            "resolution": "ambiguous",
+            "candidates": [
+              {
+                "slug": "xander-pons",
+                "name": "Xander Pons",
+                "tier": 5,
+                "confidence": 0.7,
+                "why": "tier 5 prefix: 'pon' starts word 'pons' of name 'Xander Pons'"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

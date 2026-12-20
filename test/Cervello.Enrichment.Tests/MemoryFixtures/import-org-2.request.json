@@ -1,0 +1,11 @@
+{
+  "import_key": "org-2026-11-20",
+  "dry_run": false,
+  "repo_path": "org/org_chart.json",
+  "expected_sha256": "04ce037e92c8091f8243e3725a77a563fda6c13362afdc96874a67e0eb7e61bb",
+  "complete_scopes": [
+    "alpha"
+  ],
+  "logged_by": "other",
+  "logged_at": "2026-12-02T09:12"
+}

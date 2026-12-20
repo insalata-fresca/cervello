@@ -1,0 +1,42 @@
+{
+  "status": "committed",
+  "revision": 1,
+  "replayed": false,
+  "ids_final": true,
+  "results": [
+    {
+      "index": 0,
+      "op": "relate",
+      "action": "created",
+      "ref": "$a",
+      "statement": "<id:s>",
+      "entities": [
+        "<id:e>",
+        "<id:e>"
+      ],
+      "mentions": []
+    },
+    {
+      "index": 1,
+      "op": "assert",
+      "action": "created",
+      "statement": "<id:s>",
+      "entities": [
+        "<id:e>"
+      ],
+      "mentions": []
+    },
+    {
+      "index": 2,
+      "op": "assert",
+      "action": "created",
+      "statement": "<id:s>",
+      "entities": [
+        "<id:e>"
+      ],
+      "mentions": []
+    }
+  ],
+  "conflicts": [],
+  "warnings": []
+}

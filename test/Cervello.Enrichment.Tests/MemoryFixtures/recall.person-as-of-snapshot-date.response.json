@@ -1,0 +1,462 @@
+{
+  "revision": 3,
+  "as_of": "2026-10-12",
+  "entities": [
+    {
+      "entity": "e_0000000000000000000000000000a002",
+      "canonical": "e_0000000000000000000000000000a002",
+      "kind": "person",
+      "display_name": "Iris Valdez",
+      "self": false,
+      "identity": {
+        "merged_from": [],
+        "candidate_links": [
+          {
+            "statement": "s_00000000000000000000000000001072",
+            "with": "e_0000000000000000000000000000b002",
+            "review": "proposed"
+          }
+        ]
+      },
+      "resolved": {
+        "member_of": [
+          {
+            "statement": "s_0000000000000000000000000000100e",
+            "value": {
+              "entity": "e_0000000000000000000000000000c002"
+            },
+            "scope": "chart:alpha/unit:u-a1",
+            "class": "supported"
+          }
+        ],
+        "job_title": [
+          {
+            "statement": "s_0000000000000000000000000000100f",
+            "value": {
+              "text": "Analytics Lead"
+            },
+            "scope": "chart:alpha/unit:u-a1",
+            "class": "supported"
+          }
+        ],
+        "site": [
+          {
+            "statement": "s_00000000000000000000000000001010",
+            "value": {
+              "text": "VIE"
+            },
+            "scope": "chart:alpha/unit:u-a1",
+            "class": "supported"
+          }
+        ],
+        "contract_kind": [
+          {
+            "statement": "s_00000000000000000000000000001011",
+            "value": {
+              "text": "permanent"
+            },
+            "scope": "chart:alpha/unit:u-a1",
+            "class": "supported"
+          }
+        ],
+        "is_external": [
+          {
+            "statement": "s_00000000000000000000000000001012",
+            "value": {
+              "literal": false
+            },
+            "scope": "chart:alpha/unit:u-a1",
+            "class": "supported"
+          }
+        ],
+        "head_of": [
+          {
+            "statement": "s_00000000000000000000000000001013",
+            "value": {
+              "entity": "e_0000000000000000000000000000c002"
+            },
+            "scope": "chart:alpha/unit:u-a1",
+            "class": "supported"
+          }
+        ],
+        "reports_to": [
+          {
+            "statement": "s_00000000000000000000000000001037",
+            "value": {
+              "entity": "e_0000000000000000000000000000a001"
+            },
+            "scope": "chart:alpha",
+            "class": "supported"
+          }
+        ]
+      },
+      "statements": {
+        "name": [
+          {
+            "id": "s_0000000000000000000000000000100d",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "text": "Iris Valdez"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "member_of": [
+          {
+            "id": "s_0000000000000000000000000000100e",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000c002"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a1"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "job_title": [
+          {
+            "id": "s_0000000000000000000000000000100f",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "text": "Analytics Lead"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a1"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "site": [
+          {
+            "id": "s_00000000000000000000000000001010",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "text": "VIE"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a1"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "contract_kind": [
+          {
+            "id": "s_00000000000000000000000000001011",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "text": "permanent"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a1"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "is_external": [
+          {
+            "id": "s_00000000000000000000000000001012",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "literal": false
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a1"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "head_of": [
+          {
+            "id": "s_00000000000000000000000000001013",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000c002"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha/unit:u-a1"
+            },
+            "basis": "declared",
+            "certainty": "firm",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "source_record",
+                "observed_on": "2026-10-12"
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "reports_to": [
+          {
+            "id": "s_00000000000000000000000000001037",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000a001"
+            },
+            "qualifiers": {
+              "scope": "chart:alpha"
+            },
+            "basis": "inferred",
+            "certainty": "likely",
+            "review": "accepted",
+            "authoritative": true,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "agent_inference",
+                "observed_on": null
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ],
+        "same_as": [
+          {
+            "id": "s_00000000000000000000000000001072",
+            "subject": "e_0000000000000000000000000000a002",
+            "polarity": "affirmed",
+            "value": {
+              "entity": "e_0000000000000000000000000000b002"
+            },
+            "qualifiers": {},
+            "basis": "inferred",
+            "certainty": "tentative",
+            "review": "proposed",
+            "authoritative": false,
+            "time": {
+              "from": {
+                "precision": "unknown"
+              },
+              "to": {
+                "precision": "last_seen",
+                "date": "2026-10-12"
+              },
+              "wording": null,
+              "said_at": null,
+              "anchor": "2026-10-12",
+              "class": "supported",
+              "reason": "observed"
+            },
+            "evidence": [
+              {
+                "id": "<id:n>",
+                "kind": "agent_inference",
+                "observed_on": null
+              }
+            ],
+            "corrects": null,
+            "retracted": null
+          }
+        ]
+      },
+      "conflicts": [],
+      "events": {
+        "recent": [],
+        "total": 0
+      },
+      "truncated": false
+    }
+  ],
+  "related": []
+}

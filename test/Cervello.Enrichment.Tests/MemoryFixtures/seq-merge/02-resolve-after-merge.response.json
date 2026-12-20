@@ -1,0 +1,121 @@
+{
+  "revision": 4,
+  "results": [
+    {
+      "text": "iris valdéz",
+      "kind": "person",
+      "suggested_action": "use",
+      "new_entity_hint": false,
+      "candidates": [
+        {
+          "rank": 1,
+          "entity": "e_0000000000000000000000000000a002",
+          "label": "high",
+          "display_name": "Iris Valdez",
+          "kind": "person",
+          "identity": {
+            "status": "accepted_group",
+            "links": [
+              "s_00000000000000000000000000001072"
+            ]
+          },
+          "members": [
+            {
+              "entity": "e_0000000000000000000000000000a002",
+              "scope": "chart:alpha",
+              "summary": {
+                "units": [
+                  "Analytics"
+                ],
+                "job_title": "Analytics Lead",
+                "site": "VIE"
+              }
+            },
+            {
+              "entity": "e_0000000000000000000000000000b002",
+              "scope": "chart:beta",
+              "summary": {
+                "units": [
+                  "Quant"
+                ],
+                "job_title": "Quant Analyst",
+                "site": "SIN"
+              }
+            }
+          ],
+          "signals": {
+            "attribution": 0,
+            "co_participation": 1,
+            "org_distance": 0,
+            "name_quality": 100
+          },
+          "reasons": [
+            {
+              "signal": "name_match",
+              "detail": {
+                "quality": 100,
+                "rule": "full_name"
+              },
+              "basis": "declared",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_0000000000000000000000000000100d"
+                },
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001046"
+                }
+              ]
+            },
+            {
+              "signal": "co_participation",
+              "detail": {
+                "events": 1,
+                "window_days": 90,
+                "with": [
+                  "e_0000000000000000000000000000a003"
+                ]
+              },
+              "basis": "observed",
+              "evidence": [
+                {
+                  "type": "event",
+                  "id": "e_0000000000000000000000000000d003",
+                  "occurred_at": "2026-10-27T09:30"
+                }
+              ]
+            },
+            {
+              "signal": "org_proximity",
+              "detail": {
+                "distance": 0,
+                "via": "reports_to"
+              },
+              "basis": "inferred",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001033"
+                }
+              ]
+            },
+            {
+              "signal": "accepted_identity",
+              "detail": {
+                "review": "accepted"
+              },
+              "basis": "declared",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001072"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

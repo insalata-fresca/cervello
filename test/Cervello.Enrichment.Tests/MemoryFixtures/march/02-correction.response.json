@@ -1,0 +1,20 @@
+{
+  "status": "committed",
+  "revision": 2,
+  "replayed": false,
+  "ids_final": true,
+  "results": [
+    {
+      "index": 0,
+      "op": "correct",
+      "action": "created",
+      "ref": "$s2",
+      "retraction": "<id:x>",
+      "statement": "<id:s>",
+      "entities": [],
+      "mentions": []
+    }
+  ],
+  "conflicts": [],
+  "warnings": []
+}

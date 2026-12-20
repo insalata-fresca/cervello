@@ -1,0 +1,20 @@
+{
+  "revision": 3,
+  "schema_version": 1,
+  "counts": {
+    "change_set": 3,
+    "entity": 26,
+    "entity_key": 26,
+    "mention": 1,
+    "document": 0,
+    "document_revision": 0,
+    "import": 2,
+    "source_record": 20,
+    "event_version": 6,
+    "statement": 133,
+    "review": 133,
+    "retraction": 0,
+    "evidence": 133,
+    "evidence_state": 0
+  }
+}

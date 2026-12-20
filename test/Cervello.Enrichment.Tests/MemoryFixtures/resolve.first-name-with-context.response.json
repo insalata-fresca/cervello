@@ -1,0 +1,184 @@
+{
+  "revision": 3,
+  "results": [
+    {
+      "text": "Tomas",
+      "kind": "person",
+      "suggested_action": "use",
+      "new_entity_hint": false,
+      "candidates": [
+        {
+          "rank": 1,
+          "entity": "e_0000000000000000000000000000a007",
+          "label": "high",
+          "display_name": "Tomas Lindqvist",
+          "kind": "person",
+          "identity": {
+            "status": "single",
+            "links": []
+          },
+          "members": [
+            {
+              "entity": "e_0000000000000000000000000000a007",
+              "scope": "chart:alpha",
+              "summary": {
+                "units": [
+                  "Operations"
+                ],
+                "job_title": "Operator",
+                "site": "VIE"
+              }
+            }
+          ],
+          "signals": {
+            "attribution": 0,
+            "co_participation": 3,
+            "org_distance": 0,
+            "name_quality": 70
+          },
+          "reasons": [
+            {
+              "signal": "co_participation",
+              "detail": {
+                "events": 3,
+                "window_days": 90,
+                "with": [
+                  "e_0000000000000000000000000000a005",
+                  "e_0000000000000000000000000000a003"
+                ]
+              },
+              "basis": "observed",
+              "evidence": [
+                {
+                  "type": "event",
+                  "id": "e_0000000000000000000000000000d001",
+                  "occurred_at": "2026-09-15T10:00"
+                },
+                {
+                  "type": "event",
+                  "id": "e_0000000000000000000000000000d002",
+                  "occurred_at": "2026-10-06T14:00"
+                },
+                {
+                  "type": "event",
+                  "id": "e_0000000000000000000000000000d005",
+                  "occurred_at": "2026-11-24T11:00"
+                }
+              ]
+            },
+            {
+              "signal": "org_proximity",
+              "detail": {
+                "distance": 0,
+                "via": "reports_to"
+              },
+              "basis": "inferred",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001036"
+                }
+              ]
+            },
+            {
+              "signal": "name_match",
+              "detail": {
+                "quality": 70,
+                "rule": "first_name"
+              },
+              "basis": "declared",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_0000000000000000000000000000102d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "entity": "e_0000000000000000000000000000a003",
+          "label": "medium",
+          "display_name": "Tomas Berg",
+          "kind": "person",
+          "identity": {
+            "status": "single",
+            "links": []
+          },
+          "members": [
+            {
+              "entity": "e_0000000000000000000000000000a003",
+              "scope": "chart:alpha",
+              "summary": {
+                "units": [
+                  "Analytics"
+                ],
+                "job_title": "Analyst",
+                "site": "VIE"
+              }
+            }
+          ],
+          "signals": {
+            "attribution": 0,
+            "co_participation": 1,
+            "org_distance": 3,
+            "name_quality": 70
+          },
+          "reasons": [
+            {
+              "signal": "co_participation",
+              "detail": {
+                "events": 1,
+                "window_days": 90,
+                "with": [
+                  "e_0000000000000000000000000000a005"
+                ]
+              },
+              "basis": "observed",
+              "evidence": [
+                {
+                  "type": "event",
+                  "id": "e_0000000000000000000000000000d001",
+                  "occurred_at": "2026-09-15T10:00"
+                }
+              ]
+            },
+            {
+              "signal": "org_proximity",
+              "detail": {
+                "distance": 3,
+                "via": "unit_tree"
+              },
+              "basis": "declared",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001015"
+                },
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001021"
+                }
+              ]
+            },
+            {
+              "signal": "name_match",
+              "detail": {
+                "quality": 70,
+                "rule": "first_name"
+              },
+              "basis": "declared",
+              "evidence": [
+                {
+                  "type": "statement",
+                  "id": "s_00000000000000000000000000001014"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

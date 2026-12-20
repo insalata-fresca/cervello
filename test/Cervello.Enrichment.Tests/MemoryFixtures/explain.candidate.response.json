@@ -1,0 +1,91 @@
+{
+  "revision": 3,
+  "candidate": "e_0000000000000000000000000000b002",
+  "text": "iris valdéz",
+  "rank_among": 1,
+  "identity": {
+    "status": "candidate_group",
+    "links": [
+      {
+        "statement": "s_00000000000000000000000000001072",
+        "review": "proposed",
+        "evidence": [
+          {
+            "kind": "agent_inference",
+            "premises": [
+              "s_0000000000000000000000000000100d",
+              "s_00000000000000000000000000001046"
+            ],
+            "rationale": "equal normalised full name"
+          }
+        ]
+      }
+    ]
+  },
+  "reasons": [
+    {
+      "signal": "name_match",
+      "detail": {
+        "quality": 100,
+        "rule": "full_name"
+      },
+      "basis": "declared",
+      "evidence": [
+        {
+          "type": "statement",
+          "id": "s_0000000000000000000000000000100d"
+        },
+        {
+          "type": "statement",
+          "id": "s_00000000000000000000000000001046"
+        }
+      ]
+    },
+    {
+      "signal": "candidate_link",
+      "detail": {
+        "review": "proposed",
+        "rule": "equal normalised full name"
+      },
+      "basis": "inferred",
+      "evidence": [
+        {
+          "type": "statement",
+          "id": "s_00000000000000000000000000001072"
+        }
+      ]
+    },
+    {
+      "signal": "co_participation",
+      "detail": {
+        "events": 1,
+        "window_days": 90,
+        "with": [
+          "e_0000000000000000000000000000a003"
+        ]
+      },
+      "basis": "observed",
+      "evidence": [
+        {
+          "type": "event",
+          "id": "e_0000000000000000000000000000d003",
+          "occurred_at": "2026-10-27T09:30"
+        }
+      ]
+    },
+    {
+      "signal": "org_proximity",
+      "detail": {
+        "distance": 0,
+        "via": "reports_to"
+      },
+      "basis": "inferred",
+      "evidence": [
+        {
+          "type": "statement",
+          "id": "s_00000000000000000000000000001033"
+        }
+      ]
+    }
+  ]
+}

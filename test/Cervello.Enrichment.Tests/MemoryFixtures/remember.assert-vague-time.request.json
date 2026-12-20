@@ -1,0 +1,37 @@
+{
+  "idempotency_key": "fx-vague-0001",
+  "confirm": true,
+  "evidence": [
+    {
+      "kind": "operator_statement",
+      "wording": "Iris moved team recently",
+      "said_at": "2026-12-02"
+    }
+  ],
+  "operations": [
+    {
+      "op": "assert",
+      "ref": "$s1",
+      "subject": "e_0000000000000000000000000000b002",
+      "predicate": "note",
+      "value": {
+        "text": "moved to another team"
+      },
+      "basis": "declared",
+      "certainty": "firm",
+      "valid": {
+        "from": {
+          "precision": "approx"
+        },
+        "to": {
+          "precision": "open"
+        },
+        "wording": "recently",
+        "said_at": "2026-12-02"
+      }
+    }
+  ],
+  "logged_at": "2026-12-02T09:12",
+  "logged_by": "claude",
+  "tool": "cervello_remember"
+}

@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  dotnet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Restore
+        run: dotnet restore Cervello.sln
+      - name: Build
+        run: dotnet build Cervello.sln -c Release --no-restore
+      - name: Test
+        run: dotnet test Cervello.sln -c Release --no-build --logger "console;verbosity=normal"
+
+  diarize-embed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies (no torch, no model download)
+        run: pip install numpy==1.26.4 fastapi==0.111.0 httpx python-multipart pytest
+      - name: Byte-compile
+        run: python -m py_compile diarize-embed/src/app.py diarize-embed/src/bake_models.py
+      - name: Contract tests
+        run: python -m pytest -q diarize-embed/test

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "transcript_id": "2026-12-01_0931_marta-paolo",
+  "speakers": [
+    {
+      "speaker": "1",
+      "slug": "marta-rinaldi",
+      "name": "Marta Rinaldi"
+    },
+    {
+      "speaker": "2",
+      "slug": "paolo-bianchi",
+      "name": "Paolo Bianchi"
+    }
+  ],
+  "block_overrides": [
+    {
+      "block": 7,
+      "speaker": "1"
+    }
+  ],
+  "replacements": [
+    {
+      "find": "Kiara",
+      "replace": "Chiara",
+      "blocks": null,
+      "case_sensitive": true
+    }
+  ],
+  "participants": [
+    "marta-rinaldi",
+    "paolo-bianchi"
+  ],
+  "participants_unresolved": [],
+  "aliases": [],
+  "summary": "Marta and Paolo agree to move the supplier contract signing to next Monday and to cut the travel budget line by ten percent.",
+  "events": [
+    {
+      "kind": "decision",
+      "title": "Supplier contract signing moved to next Monday",
+      "text": "Marta Rinaldi and Paolo Bianchi agree to move the signing of the supplier contract to next Monday.",
+      "at": "2026-12-01T09:31",
+      "people": [
+        "marta-rinaldi",
+        "paolo-bianchi"
+      ]
+    }
+  ]
+}

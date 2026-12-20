@@ -1,0 +1,60 @@
+{
+  "idempotency_key": "march-03-move",
+  "confirm": true,
+  "logged_at": "2026-03-10T09:00",
+  "logged_by": "claude",
+  "tool": "cervello_remember",
+  "evidence": [
+    {
+      "kind": "operator_statement",
+      "wording": "P moved to C on March 5",
+      "said_at": "2026-03-10"
+    }
+  ],
+  "operations": [
+    {
+      "op": "relate",
+      "subject": {
+        "key": {
+          "ns": "march",
+          "key": "P"
+        },
+        "create": {
+          "kind": "person"
+        }
+      },
+      "predicate": "reports_to",
+      "object": {
+        "key": {
+          "ns": "march",
+          "key": "C"
+        },
+        "create": {
+          "kind": "person"
+        }
+      },
+      "basis": "declared",
+      "certainty": "firm",
+      "valid": {
+        "from": {
+          "precision": "day",
+          "date": "2026-03-05"
+        },
+        "to": {
+          "precision": "last_seen",
+          "date": "2026-03-10"
+        },
+        "said_at": "2026-03-10"
+      }
+    },
+    {
+      "op": "retract",
+      "target": "{{march-02.results[0].statement}}",
+      "range": {
+        "from": "2026-03-05",
+        "to": null
+      },
+      "reason": "moved to C"
+    }
+  ]
+}

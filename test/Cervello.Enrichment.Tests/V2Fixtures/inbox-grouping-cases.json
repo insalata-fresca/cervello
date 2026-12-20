@@ -1,0 +1,42 @@
+{
+  "listing": [
+    "_notes.txt",
+    ".hidden.txt",
+    "A.txt",
+    "A.m4a",
+    "B.txt",
+    "B.attributed.md",
+    "C.decisions.json",
+    "D.m4a",
+    "readme.pdf",
+    "old/"
+  ],
+  "expected": {
+    "items": [
+      {
+        "item": "A",
+        "mode": "needs_review",
+        "audio": [
+          "m4a"
+        ]
+      },
+      {
+        "item": "B",
+        "mode": "clean",
+        "audio": []
+      }
+    ],
+    "skipped": [
+      {
+        "item": "C",
+        "reason": "orphan_sidecar"
+      },
+      {
+        "item": "D",
+        "reason": "audio_only"
+      }
+    ],
+    "scanned": 4,
+    "remaining": 0
+  }
+}

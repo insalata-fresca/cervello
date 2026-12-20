@@ -1,0 +1,30 @@
+{
+  "revision": 3,
+  "change_set": {
+    "revision": 3,
+    "recorded_at": "2026-12-02T09:05:00.000000Z",
+    "actor": "operator",
+    "interface": "other",
+    "tool": "cervello_timeline_log",
+    "kind": "write",
+    "undo_of": null,
+    "undone_by": null,
+    "counts": {
+      "entity": 6,
+      "entity_key": 6,
+      "mention": 1,
+      "event_version": 6,
+      "statement": 18,
+      "evidence": 18,
+      "review": 18,
+      "retraction": 0
+    },
+    "truncated": false,
+    "items": [
+      {
+        "type": "event_version",
+        "id": "<id:e>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "committed",
+  "revision": 5,
+  "imports": [
+    {
+      "scope": "chart:alpha",
+      "import": "<id:i>",
+      "observed_on": "2026-11-20",
+      "complete": true,
+      "source_diff": {
+        "added": 1,
+        "removed": 1,
+        "changed": 1,
+        "unchanged": 5,
+        "ambiguous": 0
+      },
+      "resolved_diff": {
+        "statements_added": 8,
+        "evidence_added": 43,
+        "retractions_added": 7,
+        "candidate_links_added": 0
+      }
+    },
+    {
+      "scope": "chart:beta",
+      "import": "<id:i>",
+      "observed_on": "2026-11-20",
+      "complete": false,
+      "source_diff": {
+        "added": 0,
+        "removed": 1,
+        "changed": 0,
+        "unchanged": 6,
+        "ambiguous": 0
+      },
+      "resolved_diff": {
+        "statements_added": 0,
+        "evidence_added": 44,
+        "retractions_added": 0,
+        "candidate_links_added": 0
+      }
+    }
+  ],
+  "entities": {
+    "person": 1,
+    "org_unit": 0
+  },
+  "operator": null,
+  "candidate_links": 0
+}

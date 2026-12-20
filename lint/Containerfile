@@ -1,0 +1,22 @@
+# cervello-lint (C#) - CI-time tool, not a persistent service.
+# Built by CI and pulled by the map repository's workflow on every PR touching
+# map/, inbox/, catalog/.
+#
+# Build context = lint/ (src/ only). YamlDotNet + Microsoft.Extensions.FileSystemGlobbing
+# are public nuget.org packages, restored directly, no secret needed.
+
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+COPY src/CervelloLint/ ./CervelloLint/
+RUN dotnet publish CervelloLint/CervelloLint.csproj -c Release -o /app /p:UseAppHost=false
+
+FROM mcr.microsoft.com/dotnet/runtime:8.0
+WORKDIR /app
+COPY --from=build /app .
+# git is required - --diff mode shells out to `git diff` (FileSet.cs).
+RUN apt-get update && apt-get install -y --no-install-recommends git \
+    && rm -rf /var/lib/apt/lists/*
+# Non-root; the caller mounts the cervello checkout read-only at /repo.
+RUN useradd --system --no-create-home --uid 10024 cervello-lint
+USER cervello-lint
+ENTRYPOINT ["dotnet", "cervello-lint.dll", "--repo", "/repo"]

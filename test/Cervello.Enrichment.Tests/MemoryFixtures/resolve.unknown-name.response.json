@@ -1,0 +1,12 @@
+{
+  "revision": 3,
+  "results": [
+    {
+      "text": "Zyx Quorra",
+      "kind": "person",
+      "suggested_action": "ask_operator",
+      "new_entity_hint": true,
+      "candidates": []
+    }
+  ]
+}

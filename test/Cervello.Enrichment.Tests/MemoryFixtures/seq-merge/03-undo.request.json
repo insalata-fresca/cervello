@@ -1,0 +1,13 @@
+{
+  "idempotency_key": "fx-undo-0001",
+  "confirm": true,
+  "operations": [
+    {
+      "op": "undo",
+      "change_set": 4
+    }
+  ],
+  "logged_at": "2026-12-02T09:13",
+  "logged_by": "claude",
+  "tool": "cervello_remember"
+}
